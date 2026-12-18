@@ -112,3 +112,6 @@ Each file covers one step of the workflow, and all numbers come from `config.py`
 - Boeing, G. (2017). OSMnx: New methods for acquiring, constructing, analyzing, and visualizing complex street networks. *Computers, Environment and Urban Systems, 65*, 126–139.
 - Anselin, L. (1995). Local indicators of spatial association — LISA. *Geographical Analysis, 27*(2), 93–115.
 - Rey, S. J., & Anselin, L. (2007). PySAL: A Python library of spatial analytical methods. *The Review of Regional Studies, 37*(1), 5–27.
+
+## AI Assistance
+Claude was used as a development assistant for selected tasks, including code suggestions, debugging, and technical explanations. All AI-assisted outputs were reviewed and adapted as needed during development.
