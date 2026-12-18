@@ -96,12 +96,14 @@ Each file covers one step of the workflow, and all numbers come from `config.py`
 - Everyone in a 250 m cell is placed at the cell centre, and Moran's I depends on that grid size.
 - The analysis shows *where* access is poor, not *why*.
 
-## What we learned
+## Challenges and Solutions
 
-- **Distance needs the right CRS.** Measuring in EPSG:4326 gives degrees, not metres; projecting first was essential.
-- **Network distance changes the answer.** The same parks look three times more accessible with buffers than along real streets.
-- **"Far" is not the same as "clustered."** Moran's I separates areas that are statistically significant cold spots from areas that are simply far from a park.
-- **External services fail.** The public Overpass API was often overloaded, so the code caches downloads and retries across servers.
+| Challenge | Solution |
+|---|---|
+| Distances measured in EPSG:4326 come out in degrees, not metres. | Projected all layers to EPSG:32647 (UTM 47N) before any distance, area or buffer calculation. |
+| Straight-line buffers ignore canals, major roads and gated estates. | Measured access along the OpenStreetMap walking network with a multi-source Dijkstra search. |
+| Being far from a park does not mean an area is a significant problem area. | Used Global and Local Moran's I to identify statistically significant cold spots. |
+| The public Overpass API was often overloaded during downloads. | Cached all downloads locally and added automatic retries across several servers. |
 
 ## Data and references
 
