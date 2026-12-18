@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OSMnx download cache and generated outputs (re-created by running the code)
+cache/
+outputs/
+
+# Editor / tool folders
+.vscode/
+.idea/
+.github/modernize/
